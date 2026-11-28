@@ -4,6 +4,13 @@
 
 * Fix the chart not rendering sometimes ([1c09cf6](https://github.com/RomRider/apexcharts-card/commit/1c09cf69704b1597fd875e152772e92f24f51636)), closes [#945](https://github.com/RomRider/apexcharts-card/issues/945)
 
+## [2.23.11](https://github.com/Gyang91/apexcharts-card/compare/v2.23.10...v2.23.11) (2026-11-28)
+
+
+### Bug Fixes
+
+* **deps:** Bump @ctrl/tinycolor from 4.3.1 to 4.3.2 in the shipped group ([#107](https://github.com/Gyang91/apexcharts-card/issues/107)) ([e893154](https://github.com/Gyang91/apexcharts-card/commit/e893154b7b3069e1c8753b02cd4c30c3ca2b568a))
+
 ## [2.23.10](https://github.com/Gyang91/apexcharts-card/compare/v2.23.9...v2.23.10) (2026-11-26)
 
 
