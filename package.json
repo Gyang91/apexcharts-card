@@ -72,7 +72,7 @@
     "home-assistant-js-websocket": "^9.9.0",
     "js-yaml": "^5.5.0",
     "prettier": "^3.10.1",
-    "rollup": "^4.68.7",
+    "rollup": "^4.68.8",
     "rollup-plugin-serve": "^3.0.0",
     "ts-interface-builder": "^0.3.3",
     "tslib": "^2.9.1",
