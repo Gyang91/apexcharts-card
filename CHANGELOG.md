@@ -4,6 +4,13 @@
 
 * Fix the chart not rendering sometimes ([1c09cf6](https://github.com/RomRider/apexcharts-card/commit/1c09cf69704b1597fd875e152772e92f24f51636)), closes [#945](https://github.com/RomRider/apexcharts-card/issues/945)
 
+## [2.23.12](https://github.com/Gyang91/apexcharts-card/compare/v2.23.11...v2.23.12) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** Clear critical cross-spawn advisory in dev tools ([12cdcce](https://github.com/Gyang91/apexcharts-card/commit/12cdcceda6838eadd20e7fa901a503617fe5d78c))
+
 ## [2.23.11](https://github.com/Gyang91/apexcharts-card/compare/v2.23.10...v2.23.11) (2026-11-28)
 
 
