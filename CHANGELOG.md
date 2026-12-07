@@ -4,6 +4,13 @@
 
 * Fix the chart not rendering sometimes ([1c09cf6](https://github.com/RomRider/apexcharts-card/commit/1c09cf69704b1597fd875e152772e92f24f51636)), closes [#945](https://github.com/RomRider/apexcharts-card/issues/945)
 
+## [2.23.14](https://github.com/Gyang91/apexcharts-card/compare/v2.23.13...v2.23.14) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** Bump apexcharts from 8.9.1 to 8.9.2 in the shipped group ([#117](https://github.com/Gyang91/apexcharts-card/issues/117)) ([4cbd2b4](https://github.com/Gyang91/apexcharts-card/commit/4cbd2b4bc5d2f32fd3895f0b98304e19dfe1256d))
+
 ## [2.23.13](https://github.com/Gyang91/apexcharts-card/compare/v2.23.12...v2.23.13) (2026-12-07)
 
 
