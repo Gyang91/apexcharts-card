@@ -1588,22 +1588,23 @@ export class ChartsCard extends LitElement {
     let offsetStart: number | undefined = 0;
     let offsetEnd: number | undefined = 0;
     const series = brush ? this._config?.series_in_brush : this._config?.series_in_graph;
-    const onlyGroupBy = series?.reduce((acc, serie) => {
-      // data_generator series provide their own points: they don't prevent the alignment
-      return acc && (serie.group_by.func !== 'raw' || !!serie.data_generator);
-    }, series?.length > 0);
+    // data_generator series provide their own points: they don't prevent the alignment,
+    // but at least one series must really be grouped
+    const grouped = series?.filter((serie) => serie.group_by.func !== 'raw') ?? [];
+    const onlyGroupBy =
+      grouped.length > 0 && !!series?.every((serie) => serie.group_by.func !== 'raw' || !!serie.data_generator);
     if (onlyGroupBy) {
       const range = end.getTime() - start.getTime();
       // Calendar buckets (group_by.period) already start and end on period
       // boundaries: they need no trimming.
-      offsetStart = series?.reduce((acc, serie) => {
+      offsetStart = grouped.reduce((acc, serie) => {
         if (serie.group_by.period) return acc === -1 ? 0 : Math.min(acc, 0);
         const dur = parse(serie.group_by.duration)!;
         const off = ((parse(serie.group_by.offset)! % dur) + dur) % dur; // Any possible offset is identiacal to one within [0, duration)
         if (acc === -1 || (range + off) % dur < acc) return (range + off) % dur;
         return acc;
       }, -1);
-      offsetEnd = series?.reduce((acc, serie) => {
+      offsetEnd = grouped.reduce((acc, serie) => {
         if (serie.group_by.period) return acc === -1 ? 0 : Math.min(acc, 0);
         const dur = parse(serie.group_by.duration)!;
         const off = ((parse(serie.group_by.offset)! % dur) + dur) % dur; // Any possible offset is identiacal to one within [0, duration)

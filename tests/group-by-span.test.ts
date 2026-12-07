@@ -42,4 +42,12 @@ describe('x-axis span with span.end', () => {
     expect(chart.start).toBe(start.getTime());
     expect(chart.end).toBe(end.getTime() - DAY);
   });
+
+  it('only raw data_generator series: the x-axis is not trimmed', () => {
+    const card = setup([{ entity: 'sensor.goal', type: 'line', data_generator: 'return [];' }]);
+    const { start, end } = card._getSpanDates();
+    const chart = card._findStartAndEndOfChart(start, end, false);
+    expect(chart.start).toBe(start.getTime());
+    expect(chart.end).toBe(end.getTime());
+  });
 });
