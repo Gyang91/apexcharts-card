@@ -4,6 +4,13 @@
 
 * Fix the chart not rendering sometimes ([1c09cf6](https://github.com/RomRider/apexcharts-card/commit/1c09cf69704b1597fd875e152772e92f24f51636)), closes [#945](https://github.com/RomRider/apexcharts-card/issues/945)
 
+## [2.23.13](https://github.com/Gyang91/apexcharts-card/compare/v2.23.12...v2.23.13) (2026-12-07)
+
+
+### Bug Fixes
+
+* group_by with span.end no longer drops the first column ([#115](https://github.com/Gyang91/apexcharts-card/issues/115)) ([0c5c0c7](https://github.com/Gyang91/apexcharts-card/commit/0c5c0c7ff24316984564758cb345a409ff1c4989))
+
 ## [2.23.12](https://github.com/Gyang91/apexcharts-card/compare/v2.23.11...v2.23.12) (2026-12-02)
 
 
